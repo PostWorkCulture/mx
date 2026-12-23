@@ -1,5 +1,7 @@
 # MX – 3D desert racing game
 
+**This repo is public.** Never write the owner's name, email address or PC folder paths in any file, file name or commit message. Say "the owner", or just state the decision and its date.
+
 Browser game: three.js r170, plain ES modules, no build step. Hosted on GitHub Pages from `main` (root).
 Entry point: `index.html` → `desert/desert_sprint.html`.
 
